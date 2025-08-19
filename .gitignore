@@ -1,0 +1,48 @@
+# Xcode
+.DS_Store
+build/
+DerivedData/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+
+# Swift Package Manager
+.build/
+Packages/
+Package.resolved
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Carthage
+Carthage/Build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+# Xcode Workspace
+xcshareddata/
+
+# Other
+*.xcuserstate
+
+# Local environment
+.env
+
+# Logs
+*.log
+
+# Temporary files
+*.swp
+*.tmp
+*.bak
+
+# App specific
+HistoriaApp.xcodeproj/xcuserdata/
+HistoriaApp.xcodeproj/project.xcworkspace/xcuserdata/
